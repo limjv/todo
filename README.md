@@ -1,22 +1,53 @@
 # To-Do App
 
-## Description
-A simple web-based to-do application built with Streamlit that allows users to add tasks, mark them as completed, and delete them. Tasks are stored in session state, so they persist during the session.
+# Streamlit To-Do App
 
-## Technology Stack
-- **Frontend/UI**: Streamlit (Python-based web app framework)
-- **Backend**: Python
-- **Environment**: Python Virtual Environment
+## Features
 
-## Dependent Libraries
-- streamlit
+- User authentication (register/login)
+- Persistent tasks using SQLite
+- Categories, priorities, and due dates for tasks
+- Search and filter tasks
+- Custom UI styling (see custom.css)
+- Unit and integration tests
 
-## How to Execute the Application
-1. Ensure Python is installed on your system.
-2. Create a virtual environment: `python -m venv venv`
-3. Activate the virtual environment:
-   - On Windows: `venv\Scripts\activate`
-   - On macOS/Linux: `source venv/bin/activate`
-4. Install dependencies: `pip install streamlit`
-5. Run the app: `streamlit run app.py --server.headless true`
-6. Open the provided URL in your browser to use the app.
+## Setup
+
+1. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+2. **Run the app**
+   ```bash
+   streamlit run app.py --server.headless true
+   ```
+
+3. **(Optional) Use a Python venv**
+   ```bash
+   python -m venv venv
+   ```
+
+## Testing
+
+Run all tests with:
+```bash
+pytest
+```
+
+## Deployment
+
+- App is ready for deployment on Streamlit Cloud, Heroku, or AWS.
+- For production, consider using PostgreSQL and environment variables for secrets.
+
+## References
+
+- Main logic: [app.py](app.py)
+- Database logic: [db.py](db.py)
+- Custom styles: [custom.css](custom.css)
+- Tests: [test_db.py](test_db.py), [test_app.py](test_app.py)
+
+## Notes
+
+- All changes are compatible with the original Streamlit structure.
+- No external frameworks added beyond Streamlit and pytest.

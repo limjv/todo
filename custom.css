@@ -1,0 +1,59 @@
+/* Custom CSS for To-Do App */
+
+body {
+    background-color: #f7f9fa;
+}
+
+.stApp {
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+}
+
+/* Task row styling */
+.task-row {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    margin-bottom: 8px;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+}
+
+/* Priority colors */
+.priority-High {
+    color: #e74c3c;
+    font-weight: bold;
+}
+.priority-Medium {
+    color: #f39c12;
+    font-weight: bold;
+}
+.priority-Low {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* Category badge */
+.category-badge {
+    background: #dfe6e9;
+    border-radius: 12px;
+    padding: 2px 8px;
+    font-size: 0.9em;
+    margin-right: 8px;
+}
+
+/* Due date */
+.due-date {
+    color: #636e72;
+    font-size: 0.95em;
+}
+
+/* Drag handle */
+.drag-handle {
+    cursor: grab;
+    margin-right: 8px;
+}
